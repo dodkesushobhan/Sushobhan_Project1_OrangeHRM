@@ -3,12 +3,12 @@
 <suite name="Suite">
   <test thread-count="5" name="Test">
     <classes>
-       <class name="Pages.Admin_Page"/>
-      		<!--<class name="Pages.Admin_AddUser_2"/>  
-      <class name="Pages_2.My_Info_page"/>  
-       <class name="Pages.After_AddUser_Login"/> 
-      <class name="Pages.Delete_AddedUser"/>-->
-      
+       <class name="Pages.PIM_Page"/>
+      	<class name="Pages.Admin_Page"/>  
+      <class name="Pages.Login_Page"/>  
+       <class name="Pages.Emp_PunchIn_PunchOut"/> 
+      <class name="Pages.Delete_Punchin_Punchout"/>
+      <class name="Pages.Delete_Admin_Page"/>
     </classes>
   </test> <!-- Test -->
 </suite> <!-- Suite -->
