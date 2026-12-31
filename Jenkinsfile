@@ -1,0 +1,33 @@
+
+pipeline {
+    agent any
+
+    stages {
+        stage('Checkout') {
+            steps {
+                echo 'Checking out OrangeHRM from GitHub'
+                checkout scm
+            }
+        }
+
+        stage('Build') {
+            steps {
+                echo 'Building Maven project'
+                bat 'mvn clean compile'
+            }
+        }
+
+        stage('Test') {
+            steps {
+                echo 'Running TestNG automation tests'
+                bat 'mvn test'
+            }
+        }
+    }
+
+    post {
+        always {
+            echo 'Jenkins execution completed'
+        }
+    }
+}
