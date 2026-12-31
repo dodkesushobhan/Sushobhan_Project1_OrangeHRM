@@ -12,6 +12,8 @@ import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.openqa.selenium.support.ui.WebDriverWait;
 import org.testng.annotations.Test;
 
+import io.github.bonigarcia.wdm.WebDriverManager;
+
 public class Emp_PunchIn_PunchOut {
 	@Test(dataProvider="DP" , dataProviderClass=Data_provider.class)
 	public void Method2(String Username , String Password) throws InterruptedException, IOException
@@ -30,8 +32,8 @@ public class Emp_PunchIn_PunchOut {
 		
 		int emp = 1;
 		//open browser
-		System.setProperty("webdriver.chrome.driver", "C:\\Users\\Dodke sushobhan j\\Downloads\\chromedriver-win64\\chromedriver-win64\\Chromedriver.exe");
 		ChromeDriver driver = new ChromeDriver();
+		WebDriverManager.chromedriver().setup();
 		driver.get("https://opensource-demo.orangehrmlive.com/web/index.php/auth/login");
 		driver.manage().window().maximize();
 		
