@@ -23,6 +23,6 @@ public class implicitWaitDemo {
 		driver.findElement(By.xpath("(//div[@class='lnnVSe'])[1]")).click();
 		driver.findElement(By.xpath("(//div[1]/a/div[1]/span)[12]")).click();
 		
-//		driver.quit();
+//driver.quit();
 	}
 }
