@@ -3,12 +3,11 @@
 <suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Test(failed)">
     <classes>
-      <class name="Pages.Admin_Page">
+      <class name="Pages.Emp_PunchIn_PunchOut">
         <methods>
-          <include name="openBrowser"/>
-          <include name="AddUser"/>
+          <include name="Method2" invocation-numbers="0"/>
         </methods>
-      </class> <!-- Pages.Admin_Page -->
+      </class> <!-- Pages.Emp_PunchIn_PunchOut -->
     </classes>
   </test> <!-- Test(failed) -->
 </suite> <!-- Failed suite [Suite] -->

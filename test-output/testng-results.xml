@@ -1,36 +1,63 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="1" passed="0" failed="1" skipped="0">
+<testng-results ignored="0" total="5" passed="4" failed="1" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-01-08T19:30:43 IST" name="Suite" finished-at="2026-01-08T19:31:24 IST" duration-ms="40645">
+  <suite started-at="2026-12-31T23:58:05 IST" name="Suite" finished-at="2026-12-31T23:59:41 IST" duration-ms="95818">
     <groups>
     </groups>
-    <test started-at="2026-01-08T19:30:43 IST" name="Test" finished-at="2026-01-08T19:31:24 IST" duration-ms="40645">
-      <class name="Pages.Admin_Page">
-        <test-method is-config="true" signature="openBrowser()[pri:0, instance:Pages.Admin_Page@2b71e916]" started-at="2026-01-08T19:30:43 IST" name="openBrowser" finished-at="2026-01-08T19:31:02 IST" duration-ms="18532" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- openBrowser -->
-        <test-method signature="AddUser()[pri:0, instance:Pages.Admin_Page@2b71e916]" started-at="2026-01-08T19:31:02 IST" name="AddUser" finished-at="2026-01-08T19:31:24 IST" duration-ms="21932" status="FAIL">
-          <exception class="org.openqa.selenium.TimeoutException">
+    <test started-at="2026-12-31T23:58:05 IST" name="Test" finished-at="2026-12-31T23:59:41 IST" duration-ms="95818">
+      <class name="Pages.Emp_PunchIn_PunchOut">
+        <test-method signature="Method2(java.lang.String,java.lang.String)[pri:0, instance:Pages.Emp_PunchIn_PunchOut@43bc63a3]" started-at="2026-12-31T23:58:48 IST" name="Method2" data-provider="DP" finished-at="2026-12-31T23:59:17 IST" duration-ms="29272" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Admin]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[admin123]]>
+              </value>
+            </param>
+          </params>
+          <exception class="org.openqa.selenium.NoSuchElementException">
             <message>
-              <![CDATA[Expected condition failed: waiting for visibility of element located by By.xpath: (//div[@role='listbox']//span)[1] (tried for 10 second(s) with 500 milliseconds interval)
-Build info: version: '4.10.0', revision: 'c14d967899'
+              <![CDATA[no such element: Unable to locate element: {"method":"xpath","selector":"//form/div[3]/button"}
+  (Session info: chrome=158.0.8127.36)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.25.0', revision: '8a8aea2337'
 System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.11'
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 143.0.7499.170, chrome: {chromedriverVersion: 143.0.7499.192 (be2c1f4fd45..., userDataDir: C:\Users\DODKES~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:65072}, goog:processID: 5256, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:65072/devtoo..., se:cdpVersion: 143.0.7499.170, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: f1fe6e91a2421235703716c327feea62]]>
+Command: [637c836ceb41f898fbfdfcb5db4dcbec, findElement {using=xpath, value=//form/div[3]/button}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.36, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\DODKES~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:11856}, goog:processID: 21536, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:11856/devtoo..., se:cdpVersion: 158.0.8127.36, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 637c836ceb41f898fbfdfcb5db4dcbec]]>
             </message>
             <full-stacktrace>
-              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.xpath: (//div[@role='listbox']//span)[1] (tried for 10 second(s) with 500 milliseconds interval)
-Build info: version: '4.10.0', revision: 'c14d967899'
+              <![CDATA[org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//form/div[3]/button"}
+  (Session info: chrome=158.0.8127.36)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.25.0', revision: '8a8aea2337'
 System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.11'
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 143.0.7499.170, chrome: {chromedriverVersion: 143.0.7499.192 (be2c1f4fd45..., userDataDir: C:\Users\DODKES~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:65072}, goog:processID: 5256, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:65072/devtoo..., se:cdpVersion: 143.0.7499.170, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: f1fe6e91a2421235703716c327feea62
-at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
-at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:230)
-at Pages.Admin_Page.AddUser(Admin_Page.java:48)
+Command: [637c836ceb41f898fbfdfcb5db4dcbec, findElement {using=xpath, value=//form/div[3]/button}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.36, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\DODKES~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:11856}, goog:processID: 21536, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:11856/devtoo..., se:cdpVersion: 158.0.8127.36, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 637c836ceb41f898fbfdfcb5db4dcbec
+at jdk.internal.reflect.GeneratedConstructorAccessor15.newInstance(Unknown Source)
+at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:545)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:368)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:362)
+at Pages.Emp_PunchIn_PunchOut.Method2(Emp_PunchIn_PunchOut.java:68)
 at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
 at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
 at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
@@ -56,16 +83,56 @@ at org.testng.TestNG.runSuitesSequentially(TestNG.java:1280)
 at org.testng.TestNG.runSuitesLocally(TestNG.java:1200)
 at org.testng.TestNG.runSuites(TestNG.java:1114)
 at org.testng.TestNG.run(TestNG.java:1082)
-at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:251)
-at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:77)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:116)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:379)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:83)
 ]]>
             </full-stacktrace>
-          </exception> <!-- org.openqa.selenium.TimeoutException -->
+          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Method2 -->
+      </class> <!-- Pages.Emp_PunchIn_PunchOut -->
+      <class name="Pages.PIM_Page">
+        <test-method is-config="true" signature="Method1()[pri:0, instance:Pages.PIM_Page@14cd1699]" started-at="2026-12-31T23:58:05 IST" name="Method1" finished-at="2026-12-31T23:58:10 IST" duration-ms="4731" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Method1 -->
+        <test-method signature="Add_emp()[pri:0, instance:Pages.PIM_Page@14cd1699]" started-at="2026-12-31T23:58:10 IST" name="Add_emp" finished-at="2026-12-31T23:58:21 IST" duration-ms="10823" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Add_emp -->
+      </class> <!-- Pages.PIM_Page -->
+      <class name="Pages.Admin_Page">
+        <test-method is-config="true" signature="openBrowser()[pri:0, instance:Pages.Admin_Page@54d9d12d]" started-at="2026-12-31T23:58:21 IST" name="openBrowser" finished-at="2026-12-31T23:58:26 IST" duration-ms="5286" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openBrowser -->
+        <test-method signature="AddUser()[pri:0, instance:Pages.Admin_Page@54d9d12d]" started-at="2026-12-31T23:58:26 IST" name="AddUser" finished-at="2026-12-31T23:58:38 IST" duration-ms="12037" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- AddUser -->
       </class> <!-- Pages.Admin_Page -->
+      <class name="Pages.Login_Page">
+        <test-method is-config="true" signature="openBrowser()[pri:0, instance:Pages.Login_Page@38425407]" started-at="2026-12-31T23:58:38 IST" name="openBrowser" finished-at="2026-12-31T23:58:42 IST" duration-ms="4071" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openBrowser -->
+        <test-method signature="login()[pri:0, instance:Pages.Login_Page@38425407]" started-at="2026-12-31T23:58:42 IST" name="login" finished-at="2026-12-31T23:58:48 IST" duration-ms="5870" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+      </class> <!-- Pages.Login_Page -->
+      <class name="Pages.Delete_Admin_Page">
+        <test-method is-config="true" signature="open()[pri:0, instance:Pages.Delete_Admin_Page@702657cc]" started-at="2026-12-31T23:59:17 IST" name="open" finished-at="2026-12-31T23:59:23 IST" duration-ms="5394" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- open -->
+        <test-method signature="mainMethod()[pri:0, instance:Pages.Delete_Admin_Page@702657cc]" started-at="2026-12-31T23:59:23 IST" name="mainMethod" finished-at="2026-12-31T23:59:41 IST" duration-ms="18259" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mainMethod -->
+      </class> <!-- Pages.Delete_Admin_Page -->
     </test> <!-- Test -->
   </suite> <!-- Suite -->
 </testng-results>

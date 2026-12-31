@@ -3,11 +3,11 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="day18Gridpractice.Amazon">
+      <class name="Pages.Emp_PunchIn_PunchOut">
         <methods>
-          <include name="Runedge"/>
+          <include name="Method2" invocation-numbers="0"/>
         </methods>
-      </class> <!-- day18Gridpractice.Amazon -->
+      </class> <!-- Pages.Emp_PunchIn_PunchOut -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->
