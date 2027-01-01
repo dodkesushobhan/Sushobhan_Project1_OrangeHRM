@@ -7,7 +7,6 @@ pipeline {
     }
 
     stages {
-
         stage('Checkout') {
             steps {
                 echo 'Checking out OrangeHRM from GitHub'
@@ -33,7 +32,8 @@ pipeline {
 
     post {
         always {
-            echo 'Jenkins execution completed'
+            echo 'Publishing test results'
+            junit '**/target/surefire-reports/TEST-*.xml'
         }
     }
 }
