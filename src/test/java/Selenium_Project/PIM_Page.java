@@ -55,7 +55,7 @@ public class PIM_Page {
 		String timeStr = String.valueOf(time);
 		String ID = timeStr.substring(timeStr.length() - 4);
 		wait.until(ExpectedConditions.visibilityOfElementLocated(By.xpath("//div[2]/div[1]/div[1]/div[2]/input[1]"))).sendKeys(ID);
-		wait.until(ExpectedConditions.visibilityOfElementLocated(By.xpath("//button[']"))).click();
+		wait.until(ExpectedConditions.visibilityOfElementLocated(By.xpath("//button[@type='submit']"))).click();
 
 		//Logout Login After Signup
 		
