@@ -3,12 +3,12 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="Selenium_Project.Admin_Page">
+      <class name="Selenium_Project.PIM_Page">
         <methods>
-          <include name="openBrowser"/>
-          <include name="AddUser"/>
+          <include name="Method1"/>
+          <include name="Add_emp"/>
         </methods>
-      </class> <!-- Selenium_Project.Admin_Page -->
+      </class> <!-- Selenium_Project.PIM_Page -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->
