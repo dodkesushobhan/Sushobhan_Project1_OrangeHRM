@@ -1,14 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
-<suite name="Suite">
-  <test thread-count="5" name="Test">
-    <classes>
-       <class name="Pages.PIM_Page"/>
-      	<class name="Pages.Admin_Page"/>  
-      <class name="Pages.Login_Page"/>  
-       <class name="Pages.Emp_PunchIn_PunchOut"/> 
-      <class name="Pages.Delete_Punchin_Punchout"/>
-      <class name="Pages.Delete_Admin_Page"/>
-    </classes>
-  </test> <!-- Test -->
-</suite> <!-- Suite -->
+
+<suite name="OrangeHRM Automation Suite">
+
+    <test name="Regression Tests">
+
+        <classes>
+            <class name="Selenium_Project.PIM_Page"/>
+            <class name="Selenium_Project.Admin_Page"/>
+            <class name="Selenium_Project.Login_Page"/>
+            <class name="Selenium_Project.Emp_PunchIn_PunchOut"/>
+            <class name="Selenium_Project.Delete_Punchin_Punchout"/>
+            <class name="Selenium_Project.Delete_Admin_Page"/>
+        </classes>
+
+    </test>
+
+</suite>
