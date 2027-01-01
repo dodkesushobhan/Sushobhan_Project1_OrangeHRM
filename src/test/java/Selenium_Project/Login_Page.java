@@ -1,4 +1,4 @@
-package Pages;
+package Selenium_Project;
 // 3. Login page with new credentials which is created using PIM and Admin
 import java.io.FileInputStream;
 import java.io.IOException;

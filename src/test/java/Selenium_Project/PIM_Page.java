@@ -1,4 +1,4 @@
-package Pages;
+package Selenium_Project;
 // 1. Add Employee in organization
 import java.io.FileInputStream;
 import java.io.IOException;

@@ -1,4 +1,4 @@
-package Pages;
+package Selenium_Project;
 // 2. Admin page we can make user a admin using this page 
 import java.io.FileInputStream;
 import java.io.IOException;

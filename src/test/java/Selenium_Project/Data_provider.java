@@ -1,4 +1,4 @@
-package Pages;
+package Selenium_Project;
 
 import org.testng.annotations.DataProvider;
 

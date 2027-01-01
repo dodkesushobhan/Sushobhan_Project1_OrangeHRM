@@ -1,4 +1,4 @@
-package Pages;
+package Selenium_Project;
 
 import java.io.FileInputStream;
 import java.io.IOException;
